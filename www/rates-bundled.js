@@ -1,1 +1,1 @@
-window.BUNDLED_RATES = {"date":"2026-12-27","source":"open.er-api.com (mid-market)","iqd":{"buy":1513.7843,"sell":1513.7843},"try":{"buy":51.6486,"sell":51.6486},"updatedAt":"2026-12-27T11:44:19.157Z"};
+window.BUNDLED_RATES = {"date":"2026-12-28","source":"open.er-api.com (mid-market)","iqd":{"buy":1512.8902,"sell":1512.8902},"try":{"buy":51.6507,"sell":51.6507},"updatedAt":"2026-12-28T14:07:58.835Z"};
